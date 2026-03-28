@@ -1,0 +1,16 @@
+{
+  "name": "am-roofing-and-remodeling",
+  "version": "1.0.0",
+  "description": "",
+  "main": "saver.js",
+  "scripts": {
+    "start": "node saver.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "playwright": "^1.58.2",
+    "sharp": "^0.34.5"
+  }
+}
